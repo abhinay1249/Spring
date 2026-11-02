@@ -58,5 +58,5 @@ Fundamentals [Client-Server Architecture]
 # doGet & doPost
 
     • doGet is the method where in once the user submit the details the respective details will be seen on the url of the server.
-    • In the form tag if there is no method mentioned then by default it is confirmed as get request.
+    • In the form tag if there is no method mentioned then by default it is confirmed as doGet request.
     • doPost is the method where in once the user submit the details the respective details will be not available on the screen and are hidden. 
