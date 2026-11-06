@@ -60,3 +60,5 @@ Fundamentals [Client-Server Architecture]
     • doGet is the method where in once the user submit the details the respective details will be seen on the url of the server.
     • In the form tag if there is no method mentioned then by default it is confirmed as doGet request.
     • doPost is the method where in once the user submit the details the respective details will be not available on the screen and are hidden. 
+
+• It is not recommended to include the HTML tags using the PrintWriter class within the Servlet Program itself, Since the Servlet is used to be the controller of the code and the logic but not the viewing part of the WebPage. 
