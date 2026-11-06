@@ -63,4 +63,6 @@ Fundamentals [Client-Server Architecture]
 
 • It is not recommended to include the HTML tags using the PrintWriter class within the Servlet Program itself, Since the Servlet is used to be the controller of the code and the logic but not the viewing part of the WebPage.
 
-• Usually, In a Normal Servlet Program you can include the respective HTML through PrintWriter class to dynamically showcase the name or information provided by the user on the webpage. 
+• Usually, In a Normal Servlet Program you can include the respective HTML through PrintWriter class to dynamically showcase the name or information provided by the user on the webpage. But on the other hand including the HTML tags in the servlet program is not much recommended.
+
+• To avoid this discrepancy, there enters the concept entitled as "JSP" Java Server Pages.
