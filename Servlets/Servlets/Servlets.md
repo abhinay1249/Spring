@@ -66,3 +66,5 @@ Fundamentals [Client-Server Architecture]
 • Usually, In a Normal Servlet Program you can include the respective HTML through PrintWriter class to dynamically showcase the name or information provided by the user on the webpage. But on the other hand including the HTML tags in the servlet program is not much recommended.
 
 • To avoid this discrepancy, there enters the concept entitled as "JSP" Java Server Pages.
+
+# Request Dispatching
