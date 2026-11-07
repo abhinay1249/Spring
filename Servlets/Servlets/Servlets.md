@@ -73,4 +73,4 @@ Fundamentals [Client-Server Architecture]
     • A client sends an request through HTTP protocol to the server and the server which handles the servlet program, accepts it and    then disptaches it to the consecutive servlet program and then the response is sent back to the client.
     • There are two kinds of request dispatch either through "Forward" or "Include".
         1. Forward : A request that is being routed from the client to a Servlet and then it is dispatched to the second servlet through the forward dispatch mechanism and the second servlet response is provided to the client.
-        2. Include : A request that is being routed from the client to a Servlet and then it is dispatched to the second servlet but the response from the second servlet is sent back to the first servlet and then the response is sent back to the client through the include mechanism.
+        2. Include : A request that is being routed from the client to a Servlet and then it is dispatched to the second servlet but the response from the second servlet is sent back to the first servlet and then the response is sent back to the client through the include dispatch mechanism.
