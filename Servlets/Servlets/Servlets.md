@@ -68,3 +68,7 @@ Fundamentals [Client-Server Architecture]
 • To avoid this discrepancy, there enters the concept entitled as "JSP" Java Server Pages.
 
 # Request Dispatching
+
+    • It is the process of dispatching the request recevied from one servlet program to another servlet program.
+    • A client sends an request through HTTP protocol to the server and the server which handles the servlet program, accepts it and then disptaches it to the consecutive servlet program and then the response is sent back to the client.
+     
