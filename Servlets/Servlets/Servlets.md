@@ -82,5 +82,9 @@ Fundamentals [Client-Server Architecture]
     • The respective implementation steps are below:-
 
         1. Create a sample frontend page with a sample form that holds your name, city and sign up button.
-        2. Get the requests in your servlet by the getParameter() and store it in String.
-        3. Create a HttpSession local variable that holds the request with the Session.(request.getSession()).
+        2. Head to the First Servlet Program.
+        3. Get the requests in your servlet by the getParameter() and store it in String.
+        4. Create a HttpSession local variable that holds the request with the Session.(request.getSession()).
+        5. Using the local variable, set the attributes such as the data that need to be dispatched over the servlets.
+        6. Head to the Second Servlet Program.
+        7. 
