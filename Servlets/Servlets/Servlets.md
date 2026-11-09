@@ -79,4 +79,8 @@ Fundamentals [Client-Server Architecture]
 
     • Until now we had seen dispatching request from one servlet to another servlet but incase there need to be data dispatching from servlet to another servlet. How is that possible?
     • "SESSION", this comes in place, using this we can even dispatch data from one servlet to another servlet.
-    • The respective implementation steps are below:- 
+    • The respective implementation steps are below:-
+
+        1. Create a sample frontend page with a sample form that holds your name, city and sign up button.
+        2. Get the requests in your servlet by the getParameter() and store it in String.
+        3. Create a HttpSession local variable that holds the request with the Session.(request.getSession()).
