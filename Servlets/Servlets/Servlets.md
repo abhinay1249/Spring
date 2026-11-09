@@ -74,3 +74,8 @@ Fundamentals [Client-Server Architecture]
     • There are two kinds of request dispatch either through "Forward" or "Include".
         1. Forward : A request that is being routed from the client to a Servlet and then it is dispatched to the second servlet through the forward dispatch mechanism and the second servlet response is provided to the client.
         2. Include : A request that is being routed from the client to a Servlet and then it is dispatched to the second servlet but the response from the second servlet is sent back to the first servlet and then the response is sent back to the client through the include dispatch mechanism.
+
+# Session
+
+    • Until now we had seen dispatching request from one servlet to another servlet but incase there need to be data dispatching from servlet to another servlet. How is that possible?
+    
