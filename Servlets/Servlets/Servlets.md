@@ -78,4 +78,5 @@ Fundamentals [Client-Server Architecture]
 # Session
 
     • Until now we had seen dispatching request from one servlet to another servlet but incase there need to be data dispatching from servlet to another servlet. How is that possible?
-    
+    • "SESSION", this comes in place, using this we can even dispatch data from one servlet to another servlet.
+    • The respective implementation steps are below:- 
