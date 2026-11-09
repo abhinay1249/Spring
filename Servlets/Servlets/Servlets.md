@@ -84,7 +84,8 @@ Fundamentals [Client-Server Architecture]
         1. Create a sample frontend page with a sample form that holds your name, city and sign up button.
         2. Head to the First Servlet Program.
         3. Get the requests in your servlet by the getParameter() and store it in String.
-        4. Create a HttpSession local variable that holds the request with the Session.(request.getSession()).
+        4. Create a HttpSession local variable, that holds the request with the Session.(request.getSession()).
         5. Using the local variable, set the attributes such as the data that need to be dispatched over the servlets.
         6. Head to the Second Servlet Program.
-        7. 
+        7. Create a HttpSession local variable, that states the server to not create an another Session rather than use the session that was created earlier in the First Servlet program.
+        8. 
