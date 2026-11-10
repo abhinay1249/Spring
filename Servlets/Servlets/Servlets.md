@@ -88,4 +88,4 @@ Fundamentals [Client-Server Architecture]
         5. Using the local variable, set the attributes such as the data that need to be dispatched over the servlets.
         6. Head to the Second Servlet Program.
         7. Create a HttpSession local variable, that states the server to not create an another Session rather than use the session that was created earlier in the First Servlet program.
-        8. 
+        8. Get the Attribute data from the respective first Servlet and then utilize it in the Second Servlet.
