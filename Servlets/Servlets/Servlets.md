@@ -96,4 +96,5 @@ Fundamentals [Client-Server Architecture]
 
 # Registration Page
 
-    
+    • Here is the small implementation of the entire end-to-end process from the User:Entry-Servlet-Database.
+    •
