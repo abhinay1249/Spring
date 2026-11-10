@@ -90,4 +90,6 @@ Fundamentals [Client-Server Architecture]
         7. Create a HttpSession local variable, that states the server to not create an another Session rather than use the session that was created earlier in the First Servlet program.
         8. Get the Attribute data from the respective first Servlet and then utilize it in the Second Servlet.
     
-    Note: Mostly, We do observe webpages showcasing Session Timeout. In order to perform it there is a method that will be showcasing it for us as the session.setLastInactiveMaxInterval(<time in ms>);
+    Note: Mostly, We do observe webpages showcasing Session Timeout. In order to perform it there is a method that will be showcasing it for us as the session.setLastInactiveMaxInterval(<time in seconds>);
+    • This method ensure the time in seconds set to 0 or less than 0 indicates that the session shouldn't perform any kind of timeout.
+    • The integer value that need to be entered in the interval method is seconds.
