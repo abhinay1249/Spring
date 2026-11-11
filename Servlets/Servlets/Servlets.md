@@ -103,4 +103,5 @@ Fundamentals [Client-Server Architecture]
 
 # JSP (Java Server Pages)
 
+    • It is defined as a combination of handling the features and capabilites of both HTML and Servlet within it and can perform dynamic responsiveness.
 
