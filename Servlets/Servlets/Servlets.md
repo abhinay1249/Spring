@@ -98,4 +98,5 @@ Fundamentals [Client-Server Architecture]
 
     • Here is the small implementation of the entire end-to-end process from the User:Entry-Servlet-Database.
     • User:Entry - Created a html file that holds a simple Form Details with a Sign Up Button to redirect.
-    •
+    • Servlet - Created a servlet that was integrated by handling the parameter requests from the users and storing it in the database.
+    • 
