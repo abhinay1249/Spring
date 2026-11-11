@@ -104,4 +104,6 @@ Fundamentals [Client-Server Architecture]
 # JSP (Java Server Pages)
 
     • It is defined as a combination of handling the features and capabilites of both HTML and Servlet within it and can perform dynamic responsiveness.
+    • Initially, By using PrintWriter class we are able to display the respective HTML client side integrated within the servlet program itself. This kind of approach is not a recommended approach since over the time when the amount of backend servlet logic and also the respective frontend visualization will become huge and would be difficult to handle it.
+    • 
 
