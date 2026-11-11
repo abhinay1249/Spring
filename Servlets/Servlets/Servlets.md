@@ -109,3 +109,7 @@ Fundamentals [Client-Server Architecture]
 
     • JSP is utilised to ensure both the servlet program and the the dynamic responses to the client will occur accurately.
 
+    • There may be a question stating that, dont include the HTML tags in Servlet Program but Perform Servlet Program logic in JSP where in JSP performs the features of both HTML and Servlet. Why this way?
+
+    • 
+
