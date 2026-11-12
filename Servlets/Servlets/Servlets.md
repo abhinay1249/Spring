@@ -123,4 +123,12 @@ Fundamentals [Client-Server Architecture]
 
             --> It is denoted by <%! ... %>
 
+        3. Directive Tag :- Provides instructions to the JSP container regarding how the JSP page should be processed. There are three main directives:
+
+            1. Page	    Defines page-level configurations and imports Java packages
+            2. Include	Includes another file during translation
+            3. Taglib	Declares a tag library
+
+            --> It is denoted by <%@ ... %>
+
 
