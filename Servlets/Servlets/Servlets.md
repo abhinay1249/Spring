@@ -112,5 +112,6 @@ Fundamentals [Client-Server Architecture]
     • There may be a question stating that, dont include the HTML tags in Servlet Program but Perform Servlet Program logic in JSP where in JSP performs the features of both HTML and Servlet. Why this way?
 
     • Integrating a static web page response in a Servlet Program wouldn't be efficient to perform rather than integrating a dynamic response with the Servlet Program in JSP.
-    
+
+    • Some Key Fundamentals of JSP that is required to understand and build the Servlet Program in it are listed below:- 
 
