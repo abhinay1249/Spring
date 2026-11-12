@@ -119,4 +119,6 @@ Fundamentals [Client-Server Architecture]
             
             --> It is denoted by <% ... %> 
 
+        2. Declaration Tag :- Used to declare variables and methods at the servlet class level. Variables declared here become instance variables. They are declared outside the jspService() method.
+
 
