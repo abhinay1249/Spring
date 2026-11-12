@@ -7,6 +7,7 @@
 	<meta charset="UTF-8">
 	<title>JSP Page</title>
 </head>
+
 <body>
 
 <h2> Welcome to JSP </h2>
