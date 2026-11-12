@@ -113,5 +113,7 @@ Fundamentals [Client-Server Architecture]
 
     • Integrating a static web page response in a Servlet Program wouldn't be efficient to perform rather than integrating a dynamic response with the Servlet Program in JSP.
 
-    • Some Key Fundamentals of JSP that is required to understand and build the Servlet Program in it are listed below:- 
+    • Some Key Fundamentals of JSP that is required to understand and build the Servlet Program in it are listed below:-
+
+        1. Scriptlet Tag :- Used to write Java code or business logic inside a JSP page.
 
