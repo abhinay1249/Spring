@@ -5,7 +5,7 @@
 <html>
 <head>
 	<meta charset="UTF-8">
-<title>JSP Page</title>
+	<title>JSP Page</title>
 </head>
 <body>
 
