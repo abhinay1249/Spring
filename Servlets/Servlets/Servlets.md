@@ -130,5 +130,6 @@ Fundamentals [Client-Server Architecture]
             3. Taglib	Declares a tag library
 
             --> It is denoted by <%@ ... %>
-
+    
+        4. Expression Tag :- Used to evaluate an expression and print its result directly to the response. You don't need to write out.println() inside an expression tag.
 
