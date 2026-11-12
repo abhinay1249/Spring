@@ -1,8 +1,14 @@
 <?xml version="1.0" encoding="UTF-8"?><project-modules id="moduleCoreId" project-version="1.5.0">
-    <wb-module deploy-name="ServletJspApp">
+        
+    <wb-module deploy-name="ServletJSP">
+                
         <wb-resource deploy-path="/" source-path="/WebApp" tag="defaultRootSource"/>
+                
         <wb-resource deploy-path="/WEB-INF/classes" source-path="/src/main/java"/>
-        <property name="context-root" value="ServletJspApp"/>
-        <property name="java-output-path" value="/ServletJspApp/build/classes"/>
+                
+        <property name="java-output-path" value="/ServletJSP/build/classes"/>
+        <property name="context-root" value="ServletJSP"/>
+            
     </wb-module>
+    
 </project-modules>
