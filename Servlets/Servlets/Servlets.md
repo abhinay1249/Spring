@@ -115,5 +115,8 @@ Fundamentals [Client-Server Architecture]
 
     • Some Key Fundamentals of JSP that is required to understand and build the Servlet Program in it are listed below:-
 
-        1. Scriptlet Tag :- Used to write Java code or business logic inside a JSP page.
+        1. Scriptlet Tag :- Used to write Java code or business logic inside a JSP page. The code written is translated into the       jspService() method of the generated servlet.
+            
+            --> It is denoted by <% ... %> 
+
 
