@@ -139,5 +139,5 @@ Fundamentals [Client-Server Architecture]
 
         Servlet
             • It is written in Java.
-            • The code is complied direclty by the Servlet Container.
+            • The code is directly compiled by the Servlet Container.
             • 
