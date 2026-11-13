@@ -143,4 +143,6 @@ Fundamentals [Client-Server Architecture]
             • Here we shall declare classes, objects and incase if you want to print get the PrintWriter etc.
             • Any change performed in the code, does require re-deployment upon the server.
 
-        
+        Java Server Pages
+            • It is written in HTML.
+            
