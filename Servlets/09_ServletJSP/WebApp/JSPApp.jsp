@@ -31,14 +31,12 @@
 	
 	Date date = new Date();
 
-
 %>
 
 <!-- Expression Tag -->
 
 <h2> Hello <%= user_name%>, Welcome to <%= user_company %></h2>
 <%= date %>
-
 
 </body>
 </html>
