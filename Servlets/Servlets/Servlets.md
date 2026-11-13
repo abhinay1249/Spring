@@ -140,4 +140,7 @@ Fundamentals [Client-Server Architecture]
         Servlet
             • It is written in Java.
             • The code is directly compiled by the Servlet Container.
-            • 
+            • Here we shall declare classes, objects and incase if you want to print get the PrintWriter etc.
+            • Any change performed in the code, does require re-deployment upon the server.
+
+        
