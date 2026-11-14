@@ -148,3 +148,6 @@ Fundamentals [Client-Server Architecture]
             • The Servlet Code written using tags are not direcly compiled rather, first the code within the tags are converted into Servlet Program and then being executed by the Servlet Container.
             • Everything are in the format of implict objects in the JSP.
             • Any change performed in the code, doesn't require re-deployment due to the advantage of HTML in it.
+
+# MVC (Model View Controller)
+
