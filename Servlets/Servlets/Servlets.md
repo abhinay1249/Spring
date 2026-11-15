@@ -154,3 +154,8 @@ Fundamentals [Client-Server Architecture]
     • In the earlier phase, where a respective Registration Page was developed and deployed that holds all the respective code related to the Database Connectivity and operations that are performed at database end and also the respective Handling requests done within a single Code file.
     • This kind of approach is not a suitable one, as once a huge application is built completely then the code base wouldn't be that appropriate to handle.
     
+    • The concept of MVC comes in place over here,
+
+        1. MODEL - It needs to holds all the database connectivty code and also the operations such as fetch, delete, update, insert within this module.
+        2. VIEW -  It is responsible for displaying the data and taking user input.
+        
