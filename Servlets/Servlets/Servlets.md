@@ -158,4 +158,6 @@ Fundamentals [Client-Server Architecture]
 
         1. MODEL - It needs to holds all the database connectivty code and also the operations such as fetch, delete, update, insert within this module.
         2. VIEW -  It is responsible for displaying the data and taking user input.
-        
+        3. CONTROLLER - It is responsible for managing the user inputs and updating the model. It acts a middle man between the model and the view modules. 
+
+    Note: Model and View modules cannot interact directly, With the help of Controller itself they can connect and interact about the operations.
