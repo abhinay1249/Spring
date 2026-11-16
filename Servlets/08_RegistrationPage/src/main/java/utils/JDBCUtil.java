@@ -14,7 +14,7 @@ public class JDBCUtil {
 			Class.forName("org.postgresql.Driver");
 		}
 		
-		catch (Exception e)
+		catch (ClassNotFoundException e)
 		{
 			e.printStackTrace();
 		}
