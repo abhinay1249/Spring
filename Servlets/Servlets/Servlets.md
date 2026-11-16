@@ -156,8 +156,8 @@ Fundamentals [Client-Server Architecture]
     
     • The concept of MVC comes in place over here,
 
-        1. MODEL - It needs to holds all the database connectivty code and also the operations such as fetch, delete, update, insert within this module.
-        2. VIEW -  It is responsible for displaying the data and taking user input.
-        3. CONTROLLER - It is responsible for managing the user inputs and updating the model. It acts a middle man between the model and the view modules. 
+        1. MODEL - It is responsible for all the database connectivty code and also the operations such as fetch, delete, update, insert within this module. It holds JDBC.
+        2. VIEW -  It is responsible for displaying the data and taking user input. It holds either JSP or HTML.
+        3. CONTROLLER - It is responsible for managing the user inputs and updating the model. It acts a middle man between the model and the view modules. It holds Servlets.
 
     Note: Model and View modules cannot interact directly, With the help of Controller itself they can connect and interact about the operations.
