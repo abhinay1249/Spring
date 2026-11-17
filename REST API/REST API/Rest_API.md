@@ -9,3 +9,5 @@ PreRequisite
 
 # REST API
 
+• Representational State Transfer, can be defined as a medium that is used for the exchange of a request and response between client and server.
+
