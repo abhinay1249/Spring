@@ -9,5 +9,22 @@ PreRequisite
 
 # REST API
 
-• Representational State Transfer, can be defined as a medium that is used for the exchange of a request and response between client and server.
+• REST is an architectural style used to design web services that allow different applications to communicate over HTTP.
+
+• Example: A weather application sends a request to a backend server to retrieve the current weather in New York. The server processes the request and sends the weather information as a response.
+
+• Key Terminologies to understand REST,
+    
+    Consider a Student with the following details:
+        class Student {
+            int id;
+            String name;
+            int age;
+        }  
+
+    Assume we have a student with:
+
+        ID: 101
+        Name: Abhinay
+        Age: 22
 
