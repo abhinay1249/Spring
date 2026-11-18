@@ -52,13 +52,15 @@ PreRequisite
             }
 
 Note:   Resource → Student 101 (what we access)
-
-    State → ID, name and age (current values)
-
-    Representation → JSON (how the data is communicated)
+State → ID, name and age (current values)
+Representation → JSON (how the data is communicated)
 
 # Why Does REST Transfer Representations Instead of Java Objects?
 
 • A Java object exists inside the server's JVM memory. A client application such as React or Android cannot directly access that Java object because it runs in a separate environment. Therefore, the backend converts the required object data into a standard format such as JSON.
 
 • The main idea is that REST transfers a representation of a resource's state, rather than exposing the server's internal Java object.
+
+• Serialization: Converting a Java object into a transferable representation, such as JSON.
+
+• Deserialization: Converting incoming JSON data into a Java object.
