@@ -41,5 +41,15 @@ PreRequisite
 
     3. REPRESENTATION - A representation is the format in which the server communicates a resource's state to the client.
 
+        Example: JSON representation
 
+            {
+            "id": 101,
+            "name": "Abhinay",
+            "age": 22
+            }
+
+Note:   Resource → Student 101 (what we access)
+        State → ID, name and age (current values)
+        Representation → JSON (how the data is communicated)
 
