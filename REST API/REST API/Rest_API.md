@@ -15,16 +15,31 @@ PreRequisite
 
 • Key Terminologies to understand REST,
     
-    Consider a Student with the following details:
-        class Student {
-            int id;
-            String name;
-            int age;
-        }  
+        Consider a Student with the following details:
 
-    Assume we have a student with:
+            class Student {
+                int id;
+                String name;
+                int age;
+            }  
 
-        ID: 101
-        Name: Abhinay
-        Age: 22
+        Assume we have a student with:
+
+            ID: 101
+            Name: Abhinay
+            Age: 22
+
+
+    1. RESOURCE - A resource is an entity or information exposed by a REST API.
+
+        Example: Student 101. Its endpoint could be GET /students/101
+
+    2. STATE - State refers to the current values of a resource attributes at a particular point in time.
+        
+        Example: ID = 101, Name = Abhinay, Age = 22
+        If the student's age changes to 23, the resource state changes.  
+
+    3. REPRESENTATION - A representation is the format in which the server communicates a resource's state to the client.
+
+
 
