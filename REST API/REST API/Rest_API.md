@@ -53,9 +53,7 @@ PreRequisite
 
 Note:   
     Resource → Student 101 (what we access)
-
     State → ID, name and age (current values)
-
     Representation → JSON (how the data is communicated)
 
 # Why Does REST Transfer Representations Instead of Java Objects?
