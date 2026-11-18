@@ -55,5 +55,5 @@ Note:   Resource → Student 101 (what we access)
 
 # Why Does REST Transfer Representations Instead of Java Objects?
 
-
+• A Java object exists inside the server's JVM memory. A client application such as React or Android cannot directly access that Java object because it runs in a separate environment. Therefore, the backend converts the required object data into a standard format such as JSON
 
