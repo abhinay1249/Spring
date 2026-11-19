@@ -138,11 +138,11 @@ Examples: spring-core, junit, hibernate, etc
 
 • In the pom.xml file you can find the code such as,
 
-<dependency>
-    <groupId>org.springframework</groupId>
-    <artifactId>spring-core</artifactId>
-    <version>6.1.7</version>
-</dependency>
+    <dependency>
+        <groupId>org.springframework</groupId>
+        <artifactId>spring-core</artifactId>
+        <version>6.1.7</version>
+    </dependency>
 
 • Any kind of new dependencies extracted from the mvn repository need to be added into the <dependencies> tag in the pom.xml file.
 
