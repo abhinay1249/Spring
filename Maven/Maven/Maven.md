@@ -155,7 +155,9 @@ Examples: spring-core, junit, hibernate, etc
     • Remote Repository (Company or Third-Party Server)
 
 1. Central Repository :- This is the Maven's official public repository hosted online at https://repo.maven.apache.org/maven2
+
     • It contains millions of open source libraries.
+
     • If something is not in your local repo, Maven looks here next.
 
 2. Local Repository :- This is the .m2/repository folder in your computer. It is a hidden folder.
