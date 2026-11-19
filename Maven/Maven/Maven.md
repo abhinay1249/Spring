@@ -59,6 +59,7 @@ mvn archetype:generate -DgroupId=com.abhinay -DartifactId=maven-first-app -Darch
 ### After the Command is Executed
 
 • A pom.xml is created.
+
 • A src folder is created in which it contains two folders as main and Test
 
 ### Maven Terminologies
