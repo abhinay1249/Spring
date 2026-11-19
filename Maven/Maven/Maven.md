@@ -37,7 +37,9 @@ Here it is,
 mvn archetype:generate -DgroupId=com.abhinay -DartifactId=maven-first-app -DarchetypeArtifactId=maven-archetype-quickstart -DarchetypeVersion=1.4 -DinteractiveMode=false
 
 • The above command creates a simple java project.
+
 • "mvn" - maven
+
 • "archetype:generate" - generate one project
 • "-DgroupId=com.abhinay" - package name
 • "-DartifactId=maven-first-app" - when the project is done then it will be in jar/war file the file name will be this.
