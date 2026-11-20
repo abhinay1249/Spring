@@ -184,6 +184,7 @@ Examples: spring-core, junit, hibernate, etc
 How To Check?
 
 • Get the dependency from the central repo and run the command "mvn package", it will show logs such as downloading from central repo with the dependency library that was provided.
+
 • Then again re-run the process through this command stating, "mvn clean package". 
 
 Remote Repository:- These are the repositories that are used to utilize within the company itself more relatable to private repositories.
@@ -191,7 +192,9 @@ Remote Repository:- These are the repositories that are used to utilize within t
 ### POM 
 
 • It stands for Project Object Model. It is a xml file.
+
 • It is a kind of configuration file where is used in order to communicate with maven.
+
 • Plugins are used to hold the java versions that need to be used in the project. They are built in this format,
 
 <build>
