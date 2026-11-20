@@ -161,12 +161,15 @@ Examples: spring-core, junit, hibernate, etc
     • If something is not in your local repo, Maven looks here next.
 
 2. Local Repository :- This is the .m2/repository folder in your computer. It is a hidden folder.
+
     • It is where Maven stores downloaded dependencies so it doesnt re-download them every time.
+
     • If a dependency is already here, Maven uses it directly.
 
 3. Remote Repository :- These are the additional repositories defined in the pom.xml or settings.xml
 
     • Often used by companies or private teams to host internal jars.
+
     • Maven checks these before or after central, depending on the config.
 
  
