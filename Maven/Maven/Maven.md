@@ -231,7 +231,7 @@ Remote Repository:- These are the repositories that are used to utilize within t
 
     "mvn help:effective-pom -Doutput=effective-pom.xml"
 
-• It is suggested not to change any kind of dependencies in the effective pom file.
+• It is suggested, not to change any kind of dependencies in the effective pom file.
 
 ### Maven Build LifeCycle
 
@@ -246,11 +246,16 @@ Remote Repository:- These are the repositories that are used to utilize within t
 • Compile is used to compile the entire application code.
 
 • Test phase will test your code aganist all the test cases.
+
 • Package is used to pack the entire application into a jar/war file.
+
 • Verify is used for integration testing such as once the package is ready and few plugins are added for testing, verify is used over there.
+
 • Install is used to save you application into local repository.
+
 • Deploy is used to deploy it into your Remote Repository.
  
 Key Note: - Junit is a library which is used to write the java test cases.
+
 • In Junit.juniper.api.test, there exists a method known as assertEquals which is used to verify the expected and the obtained result in the unit test cases. 
 
