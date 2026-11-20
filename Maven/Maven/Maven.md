@@ -207,21 +207,21 @@ Remote Repository:- These are the repositories that are used to utilize within t
 
 • By using properties we can store it over there and use them in the plugins section.
 
-<properties>
-    <maven.complier.source>17</maven.complier.source>
-    <maven.complier.target>17</maven.complier.target>
-</properties>
+    <properties>
+        <maven.complier.source>17</maven.complier.source>
+        <maven.complier.target>17</maven.complier.target>
+    </properties>
 
-<build>
-    <plugins>
-        <plugin>
-            <configuration>
-                <source>{maven.compiler.source}</source>
-                <target>{maven.compiler.target}</target>
-            </configuration>
-        </plugin>
-    </plugins>
-</build>
+    <build>
+        <plugins>
+            <plugin>
+                <configuration>
+                    <source>{maven.compiler.source}</source>
+                    <target>{maven.compiler.target}</target>
+                </configuration>
+            </plugin>
+        </plugins>
+    </build>
 
 ### Effective POM
 
