@@ -197,13 +197,13 @@ Remote Repository:- These are the repositories that are used to utilize within t
 
 • Plugins are used to hold the java versions that need to be used in the project. They are built in this format,
 
-<build>
-    <plugins>
-        <plugin>
-            // Plugins you wish to include
-        </plugin>
-    </plugins>
-</build>
+    <build>
+        <plugins>
+            <plugin>
+                // Plugins you wish to include
+            </plugin>
+        </plugins>
+    </build>
 
 • By using properties we can store it over there and use them in the plugins section.
 
