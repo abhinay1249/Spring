@@ -11,6 +11,8 @@ import jakarta.ws.rs.core.MediaType;
 @Path("employees")
 public class EmployeeResource {
 
+	System.out.println("Called...");
+
 	@GET
 	@Produces(MediaType.APPLICATION_XML)
 	public List<Employee> getEmployees() {
