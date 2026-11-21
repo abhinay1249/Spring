@@ -11,13 +11,13 @@ import jakarta.ws.rs.core.MediaType;
 @Path("employees")
 public class EmployeeResource {
 
-	
-
 	EmployeeRepository employees = new EmployeeRepository();
 
 	@GET
 	@Produces(MediaType.APPLICATION_XML)
 	public List<Employee> getEmployees() {
+
+		
 		
 	//		Employee emp1 = new Employee();
 	//		emp1.setEmp_id(101);
