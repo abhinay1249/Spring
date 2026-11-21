@@ -17,7 +17,7 @@ public class EmployeeResource {
 	@Produces(MediaType.APPLICATION_XML)
 	public List<Employee> getEmployees() {
 
-		
+		System.out.println("Called...");
 		
 	//		Employee emp1 = new Employee();
 	//		emp1.setEmp_id(101);
