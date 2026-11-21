@@ -54,8 +54,10 @@
         </dependency>
         -->
     </dependencies>
+
     <properties>
         <jersey.version>5.0.0-M2</jersey.version>
         <project.build.sourceEncoding>UTF-8</project.build.sourceEncoding>
     </properties>
+    
 </project>
