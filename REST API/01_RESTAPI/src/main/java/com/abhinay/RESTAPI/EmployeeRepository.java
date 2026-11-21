@@ -40,6 +40,8 @@ public class EmployeeRepository {
                 return emp;
             }
         }
+
+        return new Employee();
     }
 	
 }
