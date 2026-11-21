@@ -67,3 +67,7 @@ Note:
 • Deserialization: Converting incoming JSON data into a Java object.
 
 # Implementing REST API
+
+• A key note to remember that the dependencies present in the pom.xml shouldn't produce version conflicts. Make sure they are aligned properly.
+
+• There are some specific annotations present for implementation are listed below: - 
