@@ -71,3 +71,7 @@ Note:
 • A key note to remember that the dependencies present in the pom.xml shouldn't produce version conflicts. Make sure they are aligned properly.
 
 • There are some specific annotations present for implementation are listed below: - 
+
+    1. @Path - Defines the URL path of a resource
+    2. @GET - Maps an HTTP GET request to a Java method
+    3. @Produces - Specifies the response of the media type
