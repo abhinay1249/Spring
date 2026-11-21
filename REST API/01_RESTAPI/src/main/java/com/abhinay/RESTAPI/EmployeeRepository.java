@@ -34,7 +34,12 @@ public class EmployeeRepository {
 	}
 
     public Employee getEmployee(int emp_id){
-        
+
+        for(Employee emp: employees){
+            if(emp.getEmp_id() == emp_id){
+                return emp;
+            }
+        }
     }
 	
 }
