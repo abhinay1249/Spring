@@ -65,3 +65,5 @@ Note:
 • Serialization: Converting a Java object into a transferable representation, such as JSON.
 
 • Deserialization: Converting incoming JSON data into a Java object.
+
+# 
