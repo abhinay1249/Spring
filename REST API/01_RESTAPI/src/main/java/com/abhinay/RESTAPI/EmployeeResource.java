@@ -11,15 +11,28 @@ import jakarta.ws.rs.core.MediaType;
 @Path("employees")
 public class EmployeeResource {
 
-	System.out.println("Called...");
+	
 
 	@GET
 	@Produces(MediaType.APPLICATION_XML)
 	public List<Employee> getEmployees() {
 		
-		List<Employee> employees = Arrays.asList(emp1, emp2, emp3);
+	//		Employee emp1 = new Employee();
+	//		emp1.setEmp_id(101);
+	//		emp1.setName("Abhinay");
+	//		emp1.setAge(23);
+	//		emp1.setRole("Developer");
+	//	
+	//		Employee emp2 = new Employee();
+	//		emp2.setEmp_id(102);
+	//		emp2.setName("Varshini");
+	//		emp2.setAge(22);
+	//		emp2.setRole("ETL Developer");
+	//	
+	//		
+	//		List<Employee> employees = Arrays.asList(emp1, emp2);
 		
-		return employees;
+		return ;
 		
 	}
 	
