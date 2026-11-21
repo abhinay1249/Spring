@@ -13,6 +13,8 @@ public class EmployeeResource {
 
 	
 
+	EmployeeRepository employees = new EmployeeRepository();
+
 	@GET
 	@Produces(MediaType.APPLICATION_XML)
 	public List<Employee> getEmployees() {
@@ -32,7 +34,7 @@ public class EmployeeResource {
 	//		
 	//		List<Employee> employees = Arrays.asList(emp1, emp2);
 		
-		return ;
+		return employees.getEmployees();
 		
 	}
 	
