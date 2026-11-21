@@ -35,12 +35,5 @@ public class Employee {
 	public void setRole(String role) {
 		this.role = role;
 	}
-	
-	public Employee(int emp_id, String name, int age, String role) {
-		this.emp_id = emp_id;
-		this.name = name;
-		this.age = age;
-		this.role = role;
-	}
 
 }
