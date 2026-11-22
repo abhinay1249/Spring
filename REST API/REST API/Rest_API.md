@@ -108,3 +108,5 @@ Note:
         • Created an ArrayList to maintain employee objects.
         • Implemented a constructor to initialise the list with employee data.
         • Created a getEmployees() method to retrieve and return the employee list.
+
+        Purpose: Acts as a mock data repository between the role of a database without using an actual database connection.
