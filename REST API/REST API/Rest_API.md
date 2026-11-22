@@ -89,18 +89,14 @@ Note:
     2. EmployeeResource.java – REST Resource
 
         • Created an EmployeeResource class to expose employee information through a REST API.
-
         • Used @Path to define the resource URL endpoint.
-
         • Used @GET to handle HTTP GET requests.
-
         • Used @Produces to specify the response media type.
 
         Initial Implementation:- 
+
             • Created an ArrayList containing employee objects directly inside the resource class.
-
             • Returned the employee list through the GET endpoint.
-
             • Started the server and tested the endpoint to verify the response.
 
         Observation: Employee data was initially maintained directly within the resource class.
