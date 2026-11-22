@@ -98,4 +98,10 @@ Note:
 
         • Used @Produces to specify the response media type.
 
-        
+        Initial Implementation:- 
+            • Created an ArrayList containing employee objects directly inside the resource class.
+
+            • Returned the employee list through the GET endpoint.
+
+            • Started the server and tested the endpoint to verify the response.
+
