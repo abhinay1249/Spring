@@ -87,3 +87,5 @@ Note:
         • Implemented getters and setters to access and modify the respective variables.
 
         Purpose: Represents the Employee entity and defines the data structure for individual employee objects.
+
+    2. EmployeeResource.java – REST Resource
