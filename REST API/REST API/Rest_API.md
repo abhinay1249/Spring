@@ -110,3 +110,9 @@ Note:
         • Created a getEmployees() method to retrieve and return the employee list.
 
         Purpose: Acts as a mock data repository between the role of a database without using an actual database connection.
+
+    4. Integrating Repository with REST Resource\
+
+        • Created an EmployeeRepository object inside EmployeeResource.
+        • Used the repository object's getEmployees() method to retrieve the employee list.
+        • Updated the GET endpoint to return data obtained from the repository instead of maintaining employee data directly inside the resource class.
