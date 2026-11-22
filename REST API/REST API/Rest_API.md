@@ -101,3 +101,6 @@ Note:
 
         Observation: Employee data was initially maintained directly within the resource class.
 
+    3. EmployeeRepository.java – Mock Repository
+        
+        To separate data management from REST request handling, created a new EmployeeRepository class.
