@@ -89,3 +89,13 @@ Note:
         Purpose: Represents the Employee entity and defines the data structure for individual employee objects.
 
     2. EmployeeResource.java – REST Resource
+
+        • Created an EmployeeResource class to expose employee information through a REST API.
+
+        • Used @Path to define the resource URL endpoint.
+
+        • Used @GET to handle HTTP GET requests.
+
+        • Used @Produces to specify the response media type.
+
+        
