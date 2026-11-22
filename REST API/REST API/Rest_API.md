@@ -77,3 +77,13 @@ Note:
     3. @Produces - Specifies the response of the media type
 
 # Employee REST API – Mock Repository Implementation
+
+    1. Employee.java – Model Class
+
+        • Created an Employee class to define the structure of an employee object.
+
+        • Declared instance variables: employeeId, name, age and role using the private access modifier.
+
+        • Implemented getters and setters to access and modify the respective variables.
+
+        Purpose: Represents the Employee entity and defines the data structure for individual employee objects.
