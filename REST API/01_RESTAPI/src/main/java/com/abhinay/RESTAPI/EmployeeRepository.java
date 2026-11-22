@@ -23,7 +23,6 @@ public class EmployeeRepository {
 		emp2.setAge(22);
 		emp2.setRole("ETL Developer");
 		
-		
 		employees.add(emp1);
 		employees.add(emp2);
 		
