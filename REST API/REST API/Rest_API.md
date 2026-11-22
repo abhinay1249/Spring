@@ -116,3 +116,4 @@ Note:
         • Created an EmployeeRepository object inside EmployeeResource.
         • Used the repository object's getEmployees() method to retrieve the employee list.
         • Updated the GET endpoint to return data obtained from the repository instead of maintaining employee data directly inside the resource class.
+        • Started the server and tested the endpoint again.
