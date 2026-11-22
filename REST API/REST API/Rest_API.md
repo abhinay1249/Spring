@@ -104,3 +104,7 @@ Note:
     3. EmployeeRepository.java – Mock Repository
         
         To separate data management from REST request handling, created a new EmployeeRepository class.
+
+        • Created an ArrayList to maintain employee objects.
+        • Implemented a constructor to initialise the list with employee data.
+        • Created a getEmployees() method to retrieve and return the employee list.
