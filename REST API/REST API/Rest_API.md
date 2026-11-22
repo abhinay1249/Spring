@@ -105,3 +105,5 @@ Note:
 
             • Started the server and tested the endpoint to verify the response.
 
+        Observation: Employee data was initially maintained directly within the resource class.
+
