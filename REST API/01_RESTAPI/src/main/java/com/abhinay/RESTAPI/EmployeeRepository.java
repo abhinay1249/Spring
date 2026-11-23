@@ -23,6 +23,7 @@ public class EmployeeRepository {
 		emp2.setAge(22);
 		emp2.setRole("ETL Developer");
 		
+		
 		employees.add(emp1);
 		employees.add(emp2);
 		
@@ -31,17 +32,22 @@ public class EmployeeRepository {
 	public List<Employee> getEmployees() {
 		return employees;
 	}
-
-    public Employee getEmployee(int emp_id){
-
-        for(Employee emp: employees){
-            if(emp.getEmp_id() == emp_id){
-                return emp;
-            }
-        }
-
-        return new Employee();
-    }
 	
-}
+	public Employee getEmployee(int emp_id) {
+		
+		for(Employee emp : employees) {
+			if(emp.getEmp_id() == emp_id) {
+				return emp;
+			}
+		}
+		
+		return new Employee();
+		
+	}
 
+	public void insertEmployee(Employee emp1) {
+		
+		employees.add(emp1);
+		
+	}
+}
