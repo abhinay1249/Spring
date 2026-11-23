@@ -32,14 +32,12 @@ public class EmployeeResource {
 //		emp2.setName("Varshini");
 //		emp2.setAge(22);
 //		emp2.setRole("ETL Developer");
-//	
 //		
 //		List<Employee> employees = Arrays.asList(emp1, emp2);
 		
 		return employees.getEmployees();
 		
 	}
-	
 	
 	@GET
 	@Path("employee/{emp_id}")
