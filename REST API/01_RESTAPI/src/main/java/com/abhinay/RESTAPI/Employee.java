@@ -1,11 +1,15 @@
 package com.abhinay.RESTAPI;
 
+import jakarta.xml.bind.annotation.XmlRootElement;
+
+@XmlRootElement
 public class Employee {
 	
 	private int emp_id;
 	private String name;
 	private int age;
 	private String role;
+	
 	
 	public int getEmp_id() {
 		return emp_id;
@@ -33,6 +37,11 @@ public class Employee {
 	}
 	public void setRole(String role) {
 		this.role = role;
+	}
+	
+	@Override
+	public String toString() {
+		return "Employee [emp_id=" + emp_id + ", name=" + name + ", age=" + age + ", role=" + role + "]";
 	}
 
 }
