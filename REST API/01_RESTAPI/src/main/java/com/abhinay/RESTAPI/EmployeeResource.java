@@ -1,38 +1,60 @@
 package com.abhinay.RESTAPI;
 
+import java.util.Arrays;
 import java.util.List;
 
 import jakarta.ws.rs.GET;
+import jakarta.ws.rs.POST;
 import jakarta.ws.rs.Path;
+import jakarta.ws.rs.PathParam;
 import jakarta.ws.rs.Produces;
 import jakarta.ws.rs.core.MediaType;
 
 @Path("employees")
 public class EmployeeResource {
-
+	
 	EmployeeRepository employees = new EmployeeRepository();
 
 	@GET
 	@Produces(MediaType.APPLICATION_XML)
 	public List<Employee> getEmployees() {
-
+		
 		System.out.println("Called...");
 		
-	//		Employee emp1 = new Employee();
-	//		emp1.setEmp_id(101);
-	//		emp1.setName("Abhinay");
-	//		emp1.setAge(23);
-	//		emp1.setRole("Developer");
-	//	
-	//		Employee emp2 = new Employee();
-	//		emp2.setEmp_id(102);
-	//		emp2.setName("Varshini");
-	//		emp2.setAge(22);
-	//		emp2.setRole("ETL Developer");
-	//	
-	//		List<Employee> employees = Arrays.asList(emp1, emp2);
+//		Employee emp1 = new Employee();
+//		emp1.setEmp_id(101);
+//		emp1.setName("Abhinay");
+//		emp1.setAge(23);
+//		emp1.setRole("Developer");
+//	
+//		Employee emp2 = new Employee();
+//		emp2.setEmp_id(102);
+//		emp2.setName("Varshini");
+//		emp2.setAge(22);
+//		emp2.setRole("ETL Developer");
+//	
+//		
+//		List<Employee> employees = Arrays.asList(emp1, emp2);
 		
 		return employees.getEmployees();
 		
+	}
+	
+	
+	@GET
+	@Path("employee/{emp_id}")
+	@Produces(MediaType.APPLICATION_XML)
+	public Employee getEmployee(@PathParam("emp_id") int id) {
+		return employees.getEmployee(id);
+	}
+	
+	@POST
+	@Path("employee")
+	public Employee createEmployee(Employee emp1) {
+		
+		System.out.println(emp1);
+		employees.insertEmployee(emp1);
+		
+		return emp1;
 	}
 }
