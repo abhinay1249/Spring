@@ -127,3 +127,5 @@ Note:
 • Implemented the @POST annotation in EmployeeResource.java to handle HTTP POST requests.
 
 • Created a method that receives employee data and calls the insertEmployee() method from EmployeeRepository.java.
+
+• Implemented insertEmployee() in the repository to add the received Employee object to the existing ArrayList using employees.add().
