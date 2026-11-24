@@ -140,3 +140,7 @@ Testing using Postman
     • Provided the employee details in XML format in the request body.
     • Sent the request and verified the response containing the submitted employee data.
 
+Objective: To retrieve a particular employee from the mock repository using their Employee ID.
+
+
+
