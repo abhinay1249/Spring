@@ -16,7 +16,7 @@ public class EmployeeResource {
 	EmployeeRepository employees = new EmployeeRepository();
 
 	@GET
-	@Produces(MediaType.APPLICATION_XML)
+	@Produces({MediaType.APPLICATION_XML,MediaType.APPLICATION_JSON})
 	public List<Employee> getEmployees() {
 		
 		System.out.println("Called...");
