@@ -43,7 +43,9 @@ public class EmployeeResource {
 	@Path("employee/{emp_id}")
 	@Produces(MediaType.APPLICATION_XML)
 	public Employee getEmployee(@PathParam("emp_id") int id) {
+
 		return employees.getEmployee(id);
+		
 	}
 	
 	@POST
