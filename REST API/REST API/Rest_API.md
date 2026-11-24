@@ -134,3 +134,6 @@ Testing using Postman
 
     • Configured the API endpoint URL.
     • Selected the POST HTTP method.
+    • Set the request header Content-Type to application/xml.
+    • Provided the employee details in XML format in the request body.
+    • Sent the request and verified the response containing the submitted employee data.
