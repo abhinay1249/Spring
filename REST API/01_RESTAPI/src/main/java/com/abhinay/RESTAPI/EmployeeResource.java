@@ -41,11 +41,11 @@ public class EmployeeResource {
 	
 	@GET
 	@Path("employee/{emp_id}")
-	@Produces(MediaType.APPLICATION_XML)
+	@Produces({MediaType.APPLICATION_XML,MediaType.APPLICATION_JSON})
 	public Employee getEmployee(@PathParam("emp_id") int id) {
 
 		return employees.getEmployee(id);
-		
+
 	}
 	
 	@POST
