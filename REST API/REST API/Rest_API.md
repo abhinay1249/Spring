@@ -142,5 +142,6 @@ Testing using Postman
 
 Objective: To retrieve a particular employee from the mock repository using their Employee ID.
 
+• Implemented another GET endpoint using the @GET annotation.
 
-
+• Defined a URL path containing the employee ID using the @Path annotation.
