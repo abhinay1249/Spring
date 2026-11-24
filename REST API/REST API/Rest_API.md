@@ -129,3 +129,8 @@ Note:
 • Created a method that receives employee data and calls the insertEmployee() method from EmployeeRepository.java.
 
 • Implemented insertEmployee() in the repository to add the received Employee object to the existing ArrayList using employees.add().
+
+Testing using Postman
+
+    • Configured the API endpoint URL.
+    • Selected the POST HTTP method.
