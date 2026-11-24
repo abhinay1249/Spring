@@ -124,6 +124,8 @@ Note:
 
 # EMPLOYEE REST API - GET & POST Implementation
 
+Objective: To add a new employee to the existing mock repository through a REST API request.
+
 • Implemented the @POST annotation in EmployeeResource.java to handle HTTP POST requests.
 
 • Created a method that receives employee data and calls the insertEmployee() method from EmployeeRepository.java.
@@ -137,3 +139,4 @@ Testing using Postman
     • Set the request header Content-Type to application/xml.
     • Provided the employee details in XML format in the request body.
     • Sent the request and verified the response containing the submitted employee data.
+
