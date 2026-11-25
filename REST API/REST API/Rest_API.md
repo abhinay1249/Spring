@@ -156,3 +156,5 @@ Example : - public Employee getEmployee(@PathParam("emp_id") int id){...}
 • It is understood that in the GET request where we encounter, Produces annotation replacing APPLICATION_XML with JSON will provide us the response in JSON format.
 
 • Before you edit it, dont forget to add the respective dependencies in the pom.xml as well.
+
+• If we need to include both the types of formats and letting the client choose which format to visualize then convert the Produces annotation to this format -> @Produces({MediaType.APPLICATION_XML, MediaType.APPLICATION_JSON})
