@@ -151,4 +151,8 @@ Example : - public Employee getEmployee(@PathParam("emp_id") int id){...}
 
 • Passed the extracted ID to the repository method to identify and retrieve the corresponding employee object.
 
+# REST API - JSON Format
 
+• It is understood that in the GET request where we encounter, Produces annotation replacing APPLICATION_XML with JSON will provide us the response in JSON format.
+
+• Before you edit it, dont forget to add the respective dependencies in the pom.xml as well.
