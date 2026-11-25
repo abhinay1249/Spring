@@ -159,6 +159,4 @@ Example : - public Employee getEmployee(@PathParam("emp_id") int id){...}
 
 • If we need to include both the types of formats and letting the client choose which format to visualize then convert the Produces annotation to this format -> @Produces({MediaType.APPLICATION_XML, MediaType.APPLICATION_JSON}). This states that the formats are represented in an array format.
 
-# Content Negotiation
-
-• Content negotiation is a mechanism in REST APIs that allows the client and server to agree on the representation format of the response, such as XML or JSON.
+Content Negotiation - Content negotiation is a mechanism in REST APIs that allows the client and server to agree on the representation format of the response, such as XML or JSON.
