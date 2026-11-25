@@ -148,3 +148,7 @@ Objective: To retrieve a particular employee from the mock repository using thei
 
 • Used the @PathParam annotation to extract the employee ID from the URL.
 Example : - public Employee getEmployee(@PathParam("emp_id") int id){...}
+
+• Passed the extracted ID to the repository method to identify and retrieve the corresponding employee object.
+
+
