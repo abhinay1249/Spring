@@ -165,3 +165,9 @@ Example : - public Employee getEmployee(@PathParam("emp_id") int id){...}
 
 • Objective: To connect the REST API with a RDBMS and perform database operations instead of relying on an in-memory ArrayList.
 
+• Initially, the respective JDBC code has been implemented in the Constructor section.
+
+• All the code modifications were done completely in the Repository file itself and configured the respective JDBC operations.
+
+
+
