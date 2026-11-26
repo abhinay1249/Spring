@@ -35,7 +35,6 @@ public class EmployeeRepository {
 		
 		List<Employee> employees = new ArrayList<>();
 		
-		
 		try {
 			
 			Statement stmt = connect.createStatement();
@@ -112,6 +111,6 @@ public class EmployeeRepository {
 		} catch (Exception e) {
 			e.printStackTrace();
 		}
-		
+	
 	}
 }
