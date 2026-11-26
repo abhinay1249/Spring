@@ -163,3 +163,5 @@ Example : - public Employee getEmployee(@PathParam("emp_id") int id){...}
 
 # REST API - SQL Repository Implementation
 
+• Objective: To connect the REST API with a RDBMS and perform database operations instead of relying on an in-memory ArrayList.
+
