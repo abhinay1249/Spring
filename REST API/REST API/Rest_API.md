@@ -185,6 +185,6 @@ Example : - public Employee getEmployee(@PathParam("emp_id") int id){...}
 
 • For deleting a record, follow the same pattern of extracting the employee id from through the get method and then verify whether it is present or not.
 
-
+• If it is retrieved follow the same pattern as with @PUT method write the SQL query and execute it parallely as the same way for @DELETE operation.
 
 
