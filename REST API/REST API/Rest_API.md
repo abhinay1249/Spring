@@ -169,5 +169,7 @@ Example : - public Employee getEmployee(@PathParam("emp_id") int id){...}
 
 • All the code modifications were done completely in the Repository file itself and configured the respective JDBC operations.
 
+• For the Read operations utilized statement and result set to operate around.
 
+• For the manipulations, utilized Prepared Statement itself.
 
