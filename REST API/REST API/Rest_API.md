@@ -122,7 +122,7 @@ Note:
         
 <img width="953" height="534" alt="image" src="https://github.com/user-attachments/assets/29396ee5-3530-4cd7-899e-e44f3edaf2e8" />
 
-# EMPLOYEE REST API - GET & POST Implementation
+# EMPLOYEE REST API - @GET & @POST Implementation
 
 Objective: To add a new employee to the existing mock repository through a REST API request.
 
@@ -175,13 +175,13 @@ Example : - public Employee getEmployee(@PathParam("emp_id") int id){...}
 
 • @Consumes annotation is used to accept the incoming POST request with the media type mentioned in the annotation section.
 
-# REST API - PUT Implementation
+# REST API - @PUT Implementation
 
 • For updating the data in the database, we can perform using the PUT method it is more similar to POST itself.
 
 • For implementing @PUT try to implement the same way that was implemented for @POST but just the change the SQL query as well as the preparedstatement order.
 
-# REST API - DELETE Implementation
+# REST API - @DELETE Implementation
 
 • For deleting a record, follow the same pattern of extracting the employee id from through the get method and then verify whether it is present or not.
 
