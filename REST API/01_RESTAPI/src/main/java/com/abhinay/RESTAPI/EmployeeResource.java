@@ -1,8 +1,8 @@
 package com.abhinay.RESTAPI;
 
-import java.util.Arrays;
 import java.util.List;
 
+import jakarta.ws.rs.Consumes;
 import jakarta.ws.rs.GET;
 import jakarta.ws.rs.POST;
 import jakarta.ws.rs.Path;
@@ -50,6 +50,7 @@ public class EmployeeResource {
 	
 	@POST
 	@Path("employee")
+	@Consumes({MediaType.APPLICATION_XML,MediaType.APPLICATION_JSON})
 	public Employee createEmployee(Employee emp1) {
 		
 		System.out.println(emp1);
