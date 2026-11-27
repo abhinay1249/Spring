@@ -173,3 +173,5 @@ Example : - public Employee getEmployee(@PathParam("emp_id") int id){...}
 
 • For the manipulations, utilized Prepared Statement itself.
 
+• @Consumes annotation is used to accept the incoming POST request with the media type mentioned in the annotation section.
+
