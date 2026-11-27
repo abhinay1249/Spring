@@ -175,3 +175,7 @@ Example : - public Employee getEmployee(@PathParam("emp_id") int id){...}
 
 • @Consumes annotation is used to accept the incoming POST request with the media type mentioned in the annotation section.
 
+# REST API - PUT Implementation
+
+• 
+
