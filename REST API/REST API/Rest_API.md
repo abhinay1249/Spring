@@ -177,5 +177,7 @@ Example : - public Employee getEmployee(@PathParam("emp_id") int id){...}
 
 # REST API - PUT Implementation
 
-• 
+• For updating the data in the database, we can perform using the PUT method it is more similar to POST itself.
+
+• For implementing @PUT try to implement the same way that was implemented for @POST but just the change the SQL query as well as the preparedstatement order.
 
