@@ -181,3 +181,10 @@ Example : - public Employee getEmployee(@PathParam("emp_id") int id){...}
 
 • For implementing @PUT try to implement the same way that was implemented for @POST but just the change the SQL query as well as the preparedstatement order.
 
+# REST API - DELETE Implementation
+
+• For deleting a record, follow the same pattern of extracting the employee id from through the get method and then verify whether it is present or not.
+
+
+
+
