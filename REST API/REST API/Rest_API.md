@@ -67,6 +67,13 @@ Note:
 
 # REST API Implementation in Java
 
+1. Jersey 
+2. Spring
+
+1. Jersey
+
+
+
 # Implementing REST API
 
 • A key note to remember that the dependencies present in the pom.xml shouldn't produce version conflicts. Make sure they are aligned properly.
