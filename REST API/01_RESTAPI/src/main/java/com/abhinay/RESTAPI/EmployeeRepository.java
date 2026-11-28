@@ -111,6 +111,7 @@ public class EmployeeRepository {
 		} catch (Exception e) {
 			e.printStackTrace();
 		}
+	
 	}
 
 	public void updateEmployee(Employee emp) {
@@ -127,10 +128,26 @@ public class EmployeeRepository {
 			
 			pstmt.executeUpdate();
 			
-			
 		}catch(Exception e) {
 			e.printStackTrace();
 		}
 		
+	}
+
+	public void deleteEmployee(Employee emp) {
+		
+		String sql = "DELETE FROM RESTAPI.EMPLOYEES WHERE EMP_ID = ?";
+		
+		try {
+			
+			PreparedStatement pstmt = connect.prepareStatement(sql);
+			
+			pstmt.setInt(1, emp.getEmp_id());
+			
+			pstmt.executeUpdate();
+			
+		}catch(Exception e) {
+			e.printStackTrace();
+		}
 	}
 }
