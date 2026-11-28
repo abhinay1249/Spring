@@ -79,6 +79,14 @@ Note:
 
     • Common Annotations are @Path, @GET, @POST, @PUT, @DELETE, @Produces, @Consumes, @PathParam
 
+2. Spring (Spring Boot)
+
+    • Spring is a Java application development framework.
+    • Spring MVC provides support for building REST APIs.
+    • Spring Boot simplifies application configuration and setup making REST API development easier.
+
+    • Common Annotations are - @RestController, @RequestMapping, @GetMapping, @PostMapping, @RequestBody, @PathVariable
+
 # Implementing REST API
 
 • A key note to remember that the dependencies present in the pom.xml shouldn't produce version conflicts. Make sure they are aligned properly.
