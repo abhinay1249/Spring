@@ -8,7 +8,6 @@ PreRequisite
 
 • This request handling from the client to the server is the core Concept known as REST API (Representational State Transfer).
 
-
 # REST API
 
 • REST is an architectural style used to design web services that allow different applications to communicate over HTTP.
@@ -65,6 +64,8 @@ Note:
 • Serialization: Converting a Java object into a transferable representation, such as JSON.
 
 • Deserialization: Converting incoming JSON data into a Java object.
+
+# REST API Implementation in Java
 
 # Implementing REST API
 
