@@ -77,5 +77,16 @@ public class EmployeeResource {
 		
 	}
 	
-
+	@DELETE
+	@Path("employee/{emp_id}")
+	public Employee deleteEmployee(@PathParam("emp_id") int id) {
+		
+		Employee employee = employees.getEmployee(id);
+		
+		if(employee.getEmp_id() != 0) {
+			employees.deleteEmployee(employee);
+		}
+		
+	return employee;
+	}
 }
