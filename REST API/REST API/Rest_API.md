@@ -77,6 +77,8 @@ Note:
     • JAX-RS provides standard annotations and interfaces for building RESTful web services.
     • Jersey implements these standards to handle HTTP requests and responses.
 
+    • Common Annotations are @Path, @GET, @POST, @PUT, @DELETE, @Produces, @Consumes, @PathParam
+
 # Implementing REST API
 
 • A key note to remember that the dependencies present in the pom.xml shouldn't produce version conflicts. Make sure they are aligned properly.
