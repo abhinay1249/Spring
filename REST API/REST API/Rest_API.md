@@ -73,7 +73,7 @@ Note:
 1. Jersey (JAX-RS)
 
     • Jersey is an implementation of the JAX-RS specification.
-    • JAX-RS stands for Jakarta
+    • JAX-RS stands for Jakarta Restful Web Services.
     • JAX-RS provides standard annotations and interfaces for building RESTful web services.
     • Jersey implements these standards to handle HTTP requests and responses.
 
