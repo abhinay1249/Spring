@@ -3,8 +3,10 @@ package com.abhinay.RESTAPI;
 import java.util.List;
 
 import jakarta.ws.rs.Consumes;
+import jakarta.ws.rs.DELETE;
 import jakarta.ws.rs.GET;
 import jakarta.ws.rs.POST;
+import jakarta.ws.rs.PUT;
 import jakarta.ws.rs.Path;
 import jakarta.ws.rs.PathParam;
 import jakarta.ws.rs.Produces;
@@ -58,4 +60,22 @@ public class EmployeeResource {
 		
 		return emp;
 	}
+
+	@PUT
+	@Path("employee")
+	@Consumes({MediaType.APPLICATION_XML, MediaType.APPLICATION_JSON})
+	public Employee updateEmployee(Employee emp) {
+		
+		
+		if(employees.getEmployee(emp.getEmp_id()).getEmp_id() == 0) {
+			employees.insertEmployee(emp);
+		}else {
+			employees.updateEmployee(emp);
+		}
+		
+		return emp;
+		
+	}
+	
+
 }
