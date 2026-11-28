@@ -51,11 +51,11 @@ public class EmployeeResource {
 	@POST
 	@Path("employee")
 	@Consumes({MediaType.APPLICATION_XML,MediaType.APPLICATION_JSON})
-	public Employee createEmployee(Employee emp1) {
+	public Employee createEmployee(Employee emp) {
 		
-		System.out.println(emp1);
-		employees.insertEmployee(emp1);
+		System.out.println(emp);
+		employees.insertEmployee(emp);
 		
-		return emp1;
+		return emp;
 	}
 }
