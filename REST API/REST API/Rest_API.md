@@ -219,3 +219,5 @@ Example : - public Employee getEmployee(@PathParam("emp_id") int id){...}
     3. EmployeeRepository.java          (A Repository file that holds the connection to the database)
     4. application.properties           (A file where all the respective database credentials are stored)
 
+• Some of the key annotations in SPRING Framework are provided below:
+
