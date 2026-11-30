@@ -212,5 +212,5 @@ Example : - public Employee getEmployee(@PathParam("emp_id") int id){...}
 
 • I had created a spring starter project with the basic configurations saying as the name of the project, in the modules section do select spring web, spring data jpa(to interact with the database) and then create the project.
 
-• 
+• Create the respective sources to implement a connection between the database and the backend.
 
