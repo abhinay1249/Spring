@@ -216,5 +216,6 @@ Example : - public Employee getEmployee(@PathParam("emp_id") int id){...}
 
     1. Employee.java                    (A POJO class file that holds all the respective data)
     2. EmployeeResource.java            (A entity which is exposed by the API through its implementation)
-    3. EmployeeRepository.java          (A )
+    3. EmployeeRepository.java          (A Repository file that holds the connection to the database)
+    4. application.properties           (A file where all the respective database credentials are stored)
 
