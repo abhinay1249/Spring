@@ -210,5 +210,7 @@ Example : - public Employee getEmployee(@PathParam("emp_id") int id){...}
 
 # REST API - SPRING Implementation
 
-• I had created a spring starter project with the basic configurations saying as the name of the project, in the modules section do select spring web, spring data jpa(to interact with the database)
+• I had created a spring starter project with the basic configurations saying as the name of the project, in the modules section do select spring web, spring data jpa(to interact with the database) and then create the project.
+
+• 
 
