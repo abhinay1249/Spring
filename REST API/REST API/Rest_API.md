@@ -232,3 +232,5 @@ Example : - public Employee getEmployee(@PathParam("emp_id") int id){...}
         
         • Dependency Injection - A technique where an external framework (Spring) provides the required objects instead of the class creating them itself using 'new' keyword. 
 
+    4. @Entity - used to identify a Java class as an entity that can be mapped to a database table. The objects of this class represent records that can be stored and retrieved from a database.
+
