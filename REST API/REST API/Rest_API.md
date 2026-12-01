@@ -225,4 +225,6 @@ Example : - public Employee getEmployee(@PathParam("emp_id") int id){...}
 
     1. @RestController - used to identify a Java class as a REST controller. It tells Spring that the class is responsible for handling incoming HTTP requests and returning responses directly to the client, usually in JSON format.
     
+    2. @RequestMapping - used to map a particular URL path to a controller class or a controller method. Whenever a client sends a request to the specified URL with a matching HTTP method, Spring identifies the corresponding method and executes it. It can handle 
+    any kind of HTTP methods(not restricted to one method).
 
