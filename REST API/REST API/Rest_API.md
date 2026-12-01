@@ -219,5 +219,9 @@ Example : - public Employee getEmployee(@PathParam("emp_id") int id){...}
     3. EmployeeRepository.java          (A Repository file that holds the connection to the database)
     4. application.properties           (A file where all the respective database credentials are stored)
 
+• Annotations in Spring are used to provide instructions and configuration information to the Spring Framework. They help Spring identify classes, map HTTP requests, manage object dependencies and interact with databases.
+
 • Some of the key annotations in SPRING Framework are provided below:
+
+    1. @RestController - Used to define the class as an entirty
 
