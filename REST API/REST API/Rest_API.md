@@ -230,5 +230,5 @@ Example : - public Employee getEmployee(@PathParam("emp_id") int id){...}
 
     3. @Autowired - used for Dependency Injection. It instructs Spring to automatically provide an object of the required type to another class, instead of requiring the developer to manually create that object using the new keyword.
         
-        • Dependency Injection - A technique where an external framework (Spring) provides the required objects instead of the class creating them itself. 
+        • Dependency Injection - A technique where an external framework (Spring) provides the required objects instead of the class creating them itself using 'new' keyword. 
 
