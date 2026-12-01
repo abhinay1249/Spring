@@ -223,5 +223,6 @@ Example : - public Employee getEmployee(@PathParam("emp_id") int id){...}
 
 • Some of the key annotations in SPRING Framework are provided below:
 
-    1. @RestController - Used to define the class as an entirty
+    1. @RestController - used to identify a Java class as a REST controller. It tells Spring that the class is responsible for handling incoming HTTP requests and returning responses directly to the client, usually in JSON format.
+    
 
