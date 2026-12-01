@@ -228,3 +228,7 @@ Example : - public Employee getEmployee(@PathParam("emp_id") int id){...}
     2. @RequestMapping - used to map a particular URL path to a controller class or a controller method. Whenever a client sends a request to the specified URL with a matching HTTP method, Spring identifies the corresponding method and executes it. It can handle 
     any kind of HTTP methods(not restricted to one method).
 
+    3. @Autowired - used for Dependency Injection. It instructs Spring to automatically provide an object of the required type to another class, instead of requiring the developer to manually create that object using the new keyword.
+        
+        • Dependency Injection - A technique where an external framework (Spring) provides the required objects instead of the class creating them itself. 
+
