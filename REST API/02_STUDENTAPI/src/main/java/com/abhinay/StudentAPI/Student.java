@@ -11,7 +11,7 @@ public class Student {
 	private int age;
 	private String department;
 	
-	
+
 	public int getStudent_id() {
 		return student_id;
 	}
@@ -57,6 +57,4 @@ public class Student {
 				+ ", department=" + department + "]";
 	}
 	
-	
-
 }
