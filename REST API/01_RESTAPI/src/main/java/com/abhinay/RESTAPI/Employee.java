@@ -10,7 +10,6 @@ public class Employee {
 	private int age;
 	private String role;
 	
-	
 	public int getEmp_id() {
 		return emp_id;
 	}
