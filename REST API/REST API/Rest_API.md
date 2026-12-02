@@ -236,3 +236,5 @@ Example : - public Employee getEmployee(@PathParam("emp_id") int id){...}
 
     5. @Table - used to specify the database table associated with an entity class. It allows you to explicitly mention the table name instead of relying on the default table.
 
+    6. @Id - used to identify the primary key field of an entity class.
+
