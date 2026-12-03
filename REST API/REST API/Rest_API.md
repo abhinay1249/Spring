@@ -242,3 +242,6 @@ Example : - public Employee getEmployee(@PathParam("emp_id") int id){...}
 
 # ORM - OBJECT RELATIONAL MAPPING
 
+• ORM (Object Relational Mapping) is a programming technique that connects Java objects with relational database tables. 
+
+• It allows developers to perform database operations using Java objects rather than manually writing JDBC code and SQL queries for every operation.
