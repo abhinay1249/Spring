@@ -238,3 +238,5 @@ Example : - public Employee getEmployee(@PathParam("emp_id") int id){...}
 
     6. @Id - used to identify the primary key field of an entity class.
 
+• CrudRepository - It is a Spring Data interface that provides methods to perform basic database operations without requiring us to write SQL queries manually for every operation.
+
