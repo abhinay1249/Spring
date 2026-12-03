@@ -1,3 +1,9 @@
 # Introduction
 
 • Initial days, there has been traditional approach where in verbose JDBC code has been written to connect to a database and perform CRUD operations.
+
+• To avoid the verbose code for performing operations, there comes a concept known as,
+
+# HIBERNATE
+
+• Hibernate is an ORM tool which is used to map Java objects to the relational database tables and perform respective CRUD operations.
