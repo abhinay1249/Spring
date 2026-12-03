@@ -7,3 +7,7 @@
 # HIBERNATE
 
 • Hibernate is an ORM tool which is used to map Java objects to the relational database tables and perform respective CRUD operations.
+
+• Suppose you create a POJO class that holds data and attributes, that respective POJO class need to be mapped as a database table.
+    
+• The attributes mentioned
