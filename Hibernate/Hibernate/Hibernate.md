@@ -61,6 +61,4 @@
 
 • The asset is ready for performing operations in a database but the respective connection details aren't set up to connect to a database.
 
-• In order to connect to a database we shall need to create a file called as hibernate.cfg.xml
-
-
+• In order to connect to a database we shall need to create a file called as hibernate.cfg.xml. By using the respective XML try to present all the required fields of the database connection details to establish a connection.
