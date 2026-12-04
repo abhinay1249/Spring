@@ -75,4 +75,4 @@
 
     - Suppose let us take that the name of the file is hibernate1.cfg.xml, then it needs to be
 
-        config.
+        config.configure("hibernate1.cfg.xml");
