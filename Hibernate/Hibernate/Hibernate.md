@@ -65,6 +65,12 @@
 
 • In order to connect to a database we shall need to create a file called as hibernate.cfg.xml. By using the respective XML try to present all the required fields of the database connection details to establish a connection.
 
+    <property name="hiberanate.connection.driver_class></property>
+    <property name="hiberanate.connection.driver_class></property>
+    <property name="hiberanate.connection.driver_class></property>
+    <property name="hiberanate.connection.driver_class></property>
+    </session-factory>
+
 • Once the respective connection details are configured, there need to the a configuration set up for the annotated class for the control to identify the respective class as a table.
 
     Configuration config = new Configuration();
