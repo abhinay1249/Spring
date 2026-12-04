@@ -11,3 +11,5 @@
 • Suppose you create a POJO class that holds data and attributes, that respective POJO class need to be mapped as a database table.
     
 • The attributes mentioned will be reflected as the column names in the database table.
+
+• The objects created will be the set of records in the table.
