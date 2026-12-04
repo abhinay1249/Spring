@@ -42,6 +42,7 @@
 • With the help of any configuration itself, we shall be able to connect to a database. A Configuration is a class and an object can be created. This config helps us to a build a session factory to start a session.
 
     Configuration config = new Configuration();
+    config.configure();
 
     SessionFactory factory = config.buildSessionFactory();
 
@@ -62,3 +63,5 @@
 • The asset is ready for performing operations in a database but the respective connection details aren't set up to connect to a database.
 
 • In order to connect to a database we shall need to create a file called as hibernate.cfg.xml. By using the respective XML try to present all the required fields of the database connection details to establish a connection.
+
+• 
