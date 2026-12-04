@@ -83,3 +83,20 @@
     - Suppose let us take that the name of the file is hibernate1.cfg.xml, then it needs to be
 
         config.configure("hibernate1.cfg.xml");
+
+• For all the respective operations performed through Hibernate for interacting with database, Transaction is something integrated with each of the thing.
+
+• Transcation needs to be present in the code as well.
+
+    Configuration config = new Configuration();
+    config.addAnnotatedClass(com.abhinay.Employee.class);
+    config.configure();
+
+    SessionFactory factory = config.buildSessionFactory();
+    Session session = factory.openSession();
+
+    Transaction transaction = session.beginTransaction();
+
+    session.persist(emp);
+
+    transaction.commit();
