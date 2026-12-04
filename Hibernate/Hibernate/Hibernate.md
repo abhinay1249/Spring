@@ -67,4 +67,12 @@
 
 • Once the respective connection details are configured, there need to the a configuration set up for the annotated class for the control to identify the respective class as a table.
 
-    C
+    Configuration config = new Configuration();
+    config.addAnnotatedClass(com.abhinay.Employee.class);
+    config.configure();
+
+• Here, config.configure() handles us the hiberante.cfg.xml, incase in future if the filename is modified or any new name is given then in the configure() it needs to be mentioned.
+
+    - Suppose let us take that the name of the file is hibernate1.cfg.xml, then it needs to be
+
+        config.
