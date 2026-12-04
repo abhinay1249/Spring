@@ -13,3 +13,11 @@
 • The attributes mentioned will be reflected as the column names in the database table.
 
 • The objects created will be the set of records in the table.
+
+# Hibernate - Implementation
+
+• In order to perform operations with the database by using Hibernate, you need a session.
+
+    • Session session = null;
+
+• 
