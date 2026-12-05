@@ -51,7 +51,6 @@
 
 • Here the save() has been deprecated by the Hibernate and a replacement to it is the persistent() method.
 
-    
     Configuration config = new Configuration();
 
     SessionFactory factory = config.buildSessionFactory();
@@ -59,3 +58,9 @@
     Session session = factory.openSession();
 
     session.persistent(emp);
+
+• The asset is ready for performing operations in a database but the respective connection details aren't set up to connect to a database.
+
+• In order to connect to a database we shall need to create a file called as hibernate.cfg.xml
+
+
