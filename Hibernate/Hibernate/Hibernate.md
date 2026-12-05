@@ -38,3 +38,7 @@
     Session session = factory.openSession();
 
     session.save(emp);
+
+• With the help of any configuration itself, we shall be able to connect to a database.
+
+    Configuration config = new Configuration();
