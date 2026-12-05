@@ -31,7 +31,7 @@
 
     session.save(emp);
 
-• For handling a session or utlising it we shall need a SessionFactory to initialise the session. 
+• For handling a session or utlising it we shall need a SessionFactory to initialise the session. A SessionFactory is an interface.
 
     SessionFactory factory = null;
 
@@ -39,6 +39,6 @@
 
     session.save(emp);
 
-• With the help of any configuration itself, we shall be able to connect to a database.
+• With the help of any configuration itself, we shall be able to connect to a database. A Configuration is a class and an object can be created. 
 
     Configuration config = new Configuration();
