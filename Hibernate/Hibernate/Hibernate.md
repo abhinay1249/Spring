@@ -49,3 +49,4 @@
 
     session.save(emp);
 
+• Here the save() has been deprecated by the Hibernate and a replacement to it is the persistent() method.
