@@ -36,3 +36,5 @@
     SessionFactory factory = null;
 
     Session session = factory.openSession();
+
+    session.save(emp);
