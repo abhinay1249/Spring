@@ -39,6 +39,13 @@
 
     session.save(emp);
 
-• With the help of any configuration itself, we shall be able to connect to a database. A Configuration is a class and an object can be created. 
+• With the help of any configuration itself, we shall be able to connect to a database. A Configuration is a class and an object can be created. This config helps us to a build a session factory to start a session.
 
     Configuration config = new Configuration();
+
+    SessionFactory factory = config.buildSessionFactory();
+
+    Session session = factory.openSession();
+
+    session.save(emp);
+
