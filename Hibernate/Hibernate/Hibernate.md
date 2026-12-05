@@ -16,8 +16,12 @@
 
 # Hibernate - Implementation
 
+• Assume you have a object created,
+
+    • 
+
 • In order to perform operations with the database by using Hibernate, you need a session.
 
     • Session session = null;
 
-• 
+• For handling a session or utlising it we shall need a 
