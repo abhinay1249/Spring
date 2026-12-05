@@ -18,10 +18,13 @@
 
 • Assume you have a object created,
 
-    • 
+    • Employee emp = new Employee();
+      emp.setId(101);
+      emp.setName("Abhinay");
+      emp.setAge(23); 
 
-• In order to perform operations with the database by using Hibernate, you need a session.
+• In order to store this object within the database by using Hibernate, you need a method called as save.
 
-    • Session session = null;
+
 
 • For handling a session or utlising it we shall need a 
