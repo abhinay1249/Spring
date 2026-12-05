@@ -29,4 +29,10 @@
 
     Session session = null;
 
+    session.save(emp);
+
 • For handling a session or utlising it we shall need a SessionFactory to initialise the session. 
+
+    SessionFactory factory = null;
+
+    Session session = factory.openSession();
