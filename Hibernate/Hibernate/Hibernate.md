@@ -50,3 +50,12 @@
     session.save(emp);
 
 • Here the save() has been deprecated by the Hibernate and a replacement to it is the persistent() method.
+
+    
+    Configuration config = new Configuration();
+
+    SessionFactory factory = config.buildSessionFactory();
+
+    Session session = factory.openSession();
+
+    session.persistent(emp);
