@@ -100,3 +100,7 @@
     session.persist(emp);
 
     transaction.commit();
+
+• If the table is not created in the database then we have a method where in we can create the table and perform the operations as well through Hibernate.
+
+
