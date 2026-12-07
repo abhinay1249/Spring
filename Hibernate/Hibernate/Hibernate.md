@@ -103,4 +103,8 @@
 
 • If the table is not created in the database then we have a method where in we can create the table and perform the operations as well through Hibernate.
 
+    <property name = "hibernate.hbm2ddl.auto>create</property>
+    <property name = "hibernate.hbm2ddl.auto>create</property>
 
+    - If you use create, then the table will be created every time, the code has run.
+    - If you use udpate, then the table will be created every time, the code has run.
