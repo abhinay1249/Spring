@@ -16,6 +16,8 @@
 
 # Hibernate - Implementation
 
+## INSERT
+
 • Assume you have a object created,
 
     Employee emp = new Employee();
@@ -108,3 +110,15 @@
 
     - If you use create, then the table will be created every time, when the code has run.
     - If you use udpate, then the table will not be created every time, when the code has run.
+
+## FETCH
+
+• In order to perform fetch the data, all you can do is that perform the session.find();
+
+• You dont need a transaction as well over here.
+
+    session.find(Employee.class, 101);
+
+• There are two types of fetching here:-
+
+        1.  
