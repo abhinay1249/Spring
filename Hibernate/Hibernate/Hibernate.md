@@ -121,4 +121,6 @@
 
 • There are two types of fetching here:-
 
-        1.  
+        1. Lazy Fetching - It is a type of fetching strategy using byId(Employee.class).getReference(101) this will execute a query when the data is being printed.
+
+        2. Eager Fetching - It is a type of fetching strategy 
