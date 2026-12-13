@@ -124,5 +124,3 @@
         1. Lazy Fetching - It is a type of fetching strategy using through byId(Employee.class).getReference(101) this will execute a query when the data is being printed.
 
         2. Eager Fetching - It is a type of fetching strategy using through .find(Employee.class,103) this will execute a query even though the data is not being printed.
-
-`
