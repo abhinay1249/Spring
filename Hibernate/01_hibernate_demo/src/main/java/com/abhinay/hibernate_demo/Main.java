@@ -26,11 +26,11 @@ public class Main {
     	// Transaction transaction = session.beginTransaction();
 
 
-		Employee
+    	Employee emp = session.find(Employee.class, 123); // eager fetching
     	
-    	session.persist(emp);
+    	Employee emp1 = session.byId(Employee.class).getReference(123);// lazy fetching
     	
-    	transaction.commit();
+    	// transaction.commit();
     	
     	session.close();
     	factory.close();
