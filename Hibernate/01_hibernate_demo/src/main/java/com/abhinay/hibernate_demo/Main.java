@@ -2,7 +2,6 @@ package com.abhinay.hibernate_demo;
 
 import org.hibernate.Session;
 import org.hibernate.SessionFactory;
-import org.hibernate.Transaction;
 import org.hibernate.cfg.Configuration;
 
 public class Main {
@@ -25,10 +24,11 @@ public class Main {
     	
     	// Transaction transaction = session.beginTransaction();
 
+		// Read the data or Fetch the data from the Database
 
-    	Employee emp = session.find(Employee.class, 123); // eager fetching
+    	// Employee emp = session.find(Employee.class, 123); // eager fetching
     	
-    	Employee emp1 = session.byId(Employee.class).getReference(123);// lazy fetching
+    	// Employee emp1 = session.byId(Employee.class).getReference(123);// lazy fetching
     	
     	// transaction.commit();
     	
