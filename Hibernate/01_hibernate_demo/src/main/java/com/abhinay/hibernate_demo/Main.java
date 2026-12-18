@@ -7,12 +7,12 @@ import org.hibernate.cfg.Configuration;
 public class Main {
     public static void main(String[] args) {
         
-    	// Employee emp = new Employee();
+    	Employee emp = new Employee();
     	
-    	// emp.setEmp_id(123);
-    	// emp.setName("Abhinay");
-    	// emp.setAge(23);
-    	// emp.setDepartment("Development");
+    	emp.setEmp_id(123);
+    	emp.setName("Abhinay Marise");
+    	emp.setAge(23);
+    	emp.setDepartment("Development");
     	
     	Configuration config = new Configuration();
     	config.addAnnotatedClass(com.abhinay.hibernate_demo.Employee.class);
@@ -22,15 +22,20 @@ public class Main {
     	
     	Session session = factory.openSession();
     	
-    	// Transaction transaction = session.beginTransaction();
+    	Transaction transaction = session.beginTransaction();
 
 		// Read the data or Fetch the data from the Database
 
-    	// Employee emp = session.find(Employee.class, 123); // eager fetching
+    		// Employee emp = session.find(Employee.class, 123); // eager fetching
     	
-    	// Employee emp1 = session.byId(Employee.class).getReference(123);// lazy fetching
+    		// Employee emp1 = session.byId(Employee.class).getReference(123);// lazy fetching
     	
-    	// transaction.commit();
+		// Updates the data
+
+			session.merge(emp);
+
+
+    	transaction.commit();
     	
     	session.close();
     	factory.close();
