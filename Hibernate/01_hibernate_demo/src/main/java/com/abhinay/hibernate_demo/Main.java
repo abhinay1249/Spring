@@ -2,6 +2,7 @@ package com.abhinay.hibernate_demo;
 
 import org.hibernate.Session;
 import org.hibernate.SessionFactory;
+import org.hibernate.Transaction;
 import org.hibernate.cfg.Configuration;
 
 public class Main {
@@ -33,7 +34,6 @@ public class Main {
 		// Updates the data
 
 			session.merge(emp);
-
 
     	transaction.commit();
     	
