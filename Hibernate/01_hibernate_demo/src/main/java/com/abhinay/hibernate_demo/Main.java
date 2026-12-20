@@ -25,6 +25,10 @@ public class Main {
     	
     	Transaction transaction = session.beginTransaction();
 
+		// Inserts the data
+
+			session.persist(emp);
+
 		// Read the data or Fetch the data from the Database
 
     		// Employee emp = session.find(Employee.class, 123); // eager fetching
