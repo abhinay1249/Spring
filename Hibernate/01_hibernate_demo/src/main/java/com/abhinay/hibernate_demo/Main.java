@@ -27,7 +27,7 @@ public class Main {
 
 		// Inserts the data
 
-			session.persist(emp);
+			// session.persist(emp);
 
 		// Read the data or Fetch the data from the Database
 
