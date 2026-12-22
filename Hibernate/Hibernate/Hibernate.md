@@ -124,3 +124,13 @@
         1. Lazy Fetching - It is a type of fetching strategy using through byId(Employee.class).getReference(101) this will execute a query when the data is being printed.
 
         2. Eager Fetching - It is a type of fetching strategy using through .find(Employee.class,103) this will execute a query even though the data is not being printed.
+
+## UPDATE (UPSERT)
+
+• In order to update the data we can perform by using the transaction and the session.
+
+• The query will execute to update the record, incase the record is not found then it will insert the data.
+
+    Transaction transaction = session.beginTransaction();
+    session.merge(emp);
+  	transaction.commit();
