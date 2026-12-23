@@ -134,3 +134,9 @@
     Transaction transaction = session.beginTransaction();
     session.merge(emp);
   	transaction.commit();
+
+## DELETE
+
+• In order to delete the data, we can perform by fetching the object and removing it.
+
+
