@@ -139,4 +139,9 @@
 
 • In order to delete the data, we can perform by fetching the object and removing it.
 
+    Transaction transaction = session.beginTransaction();
 
+    Employee emp = session.find(Employee.class, 124);
+
+    session.remove(emp);
+  	transaction.commit();
