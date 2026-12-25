@@ -39,6 +39,8 @@ public class Main {
 
 			session.merge(emp);
 
+		// Deletes the data
+
     	transaction.commit();
     	
     	session.close();
