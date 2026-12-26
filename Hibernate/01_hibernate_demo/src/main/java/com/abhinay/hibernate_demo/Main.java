@@ -8,12 +8,12 @@ import org.hibernate.cfg.Configuration;
 public class Main {
     public static void main(String[] args) {
         
-    	Employee emp = new Employee();
+    	// Employee emp = new Employee();
     	
-    	emp.setEmp_id(123);
-    	emp.setName("Abhinay Marise");
-    	emp.setAge(23);
-    	emp.setDepartment("Development");
+    	// emp.setEmp_id(123);
+    	// emp.setName("Abhinay Marise");
+    	// emp.setAge(23);
+    	// emp.setDepartment("Development");
     	
     	Configuration config = new Configuration();
     	config.addAnnotatedClass(com.abhinay.hibernate_demo.Employee.class);
@@ -40,6 +40,10 @@ public class Main {
 			session.merge(emp);
 
 		// Deletes the data
+
+			Employee emp = session.find(Employee.class, 124);
+    	
+    		session.remove(emp);
 
     	transaction.commit();
     	
