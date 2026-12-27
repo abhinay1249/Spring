@@ -161,3 +161,5 @@ Fundamentals [Client-Server Architecture]
         3. CONTROLLER - It is responsible for managing the user inputs and updating the model. It acts a middle man between the model and the view modules. It holds Servlets.
 
     Note: Model and View modules cannot interact directly, With the help of Controller itself they can connect and interact about the operations.
+
+    <img width="1190" height="612" alt="Screenshot 2026-12-27 132239" src="https://github.com/user-attachments/assets/64656683-92af-4db9-825a-922c3bef405b" />
