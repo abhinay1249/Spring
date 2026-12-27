@@ -37,7 +37,7 @@ public class Main {
     	
 		// Updates the data
 
-			session.merge(emp);
+			// session.merge(emp);
 
 		// Deletes the data
 
