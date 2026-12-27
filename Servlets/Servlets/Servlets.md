@@ -78,7 +78,9 @@ Fundamentals [Client-Server Architecture]
 # Session
 
 • Until now we had seen dispatching request from one servlet to another servlet but incase there need to be data dispatching from servlet to another servlet. How is that possible?
+
 • "SESSION", this comes in place, using this we can even dispatch data from one servlet to another servlet.
+
 • The respective implementation steps are below:-
 
         1. Create a sample frontend page with a sample form that holds your name, city and sign up button.
@@ -104,7 +106,9 @@ Note: Mostly, We do observe webpages showcasing Session Timeout. In order to per
 # JSP (Java Server Pages)
 
 • It is defined as a combination of handling the features and capabilites of both HTML and Servlet within it and can perform dynamic responsiveness.
+
 • Initially, By using PrintWriter class we are able to display the respective HTML client side integrated within the servlet program itself. This kind of approach is not a recommended approach since over the time when the amount of backend servlet logic and also the respective frontend visualization will become huge and would be difficult to handle it.
+
 • HTML is a static responsive language to present, to overcome it and perform the respective dynamic responsiveness we will use,
 
 • JSP is utilised to ensure both the servlet program and the the dynamic responses to the client will occur accurately.
@@ -151,10 +155,11 @@ Note: Mostly, We do observe webpages showcasing Session Timeout. In order to per
 
 # MVC (Model View Controller)
 
-    • In the earlier phase, where a respective Registration Page was developed and deployed that holds all the respective code related to the Database Connectivity and operations that are performed at database end and also the respective Handling requests done within a single Code file.
-    • This kind of approach is not a suitable one, as once a huge application is built completely then the code base wouldn't be that appropriate to handle.
+• In the earlier phase, where a respective Registration Page was developed and deployed that holds all the respective code related to the Database Connectivity and operations that are performed at database end and also the respective Handling requests done within a single Code file.
+
+• This kind of approach is not a suitable one, as once a huge application is built completely then the code base wouldn't be that appropriate to handle.
     
-    • The concept of MVC comes in place over here,
+• The concept of MVC comes in place over here,
 
         1. MODEL - It is responsible for all the database connectivty code and also the operations such as fetch, delete, update, insert within this module. It holds JDBC.
         2. VIEW -  It is responsible for displaying the data and taking user input. It holds either JSP or HTML.
