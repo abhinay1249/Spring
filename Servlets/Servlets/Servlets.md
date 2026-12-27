@@ -77,9 +77,9 @@ Fundamentals [Client-Server Architecture]
 
 # Session
 
-    • Until now we had seen dispatching request from one servlet to another servlet but incase there need to be data dispatching from servlet to another servlet. How is that possible?
-    • "SESSION", this comes in place, using this we can even dispatch data from one servlet to another servlet.
-    • The respective implementation steps are below:-
+• Until now we had seen dispatching request from one servlet to another servlet but incase there need to be data dispatching from servlet to another servlet. How is that possible?
+• "SESSION", this comes in place, using this we can even dispatch data from one servlet to another servlet.
+• The respective implementation steps are below:-
 
         1. Create a sample frontend page with a sample form that holds your name, city and sign up button.
         2. Head to the First Servlet Program.
@@ -90,28 +90,28 @@ Fundamentals [Client-Server Architecture]
         7. Create a HttpSession local variable, that states the server to not create an another Session rather than use the session that was created earlier in the First Servlet program.
         8. Get the Attribute data from the respective first Servlet and then utilize it in the Second Servlet.
     
-    Note: Mostly, We do observe webpages showcasing Session Timeout. In order to perform it there is a method that will be showcasing it for us as the session.setLastInactiveMaxInterval(<time in seconds>);
+Note: Mostly, We do observe webpages showcasing Session Timeout. In order to perform it there is a method that will be showcasing it for us as the session.setLastInactiveMaxInterval(<time in seconds>);
     • This method ensure the time in seconds set to 0 or less than 0 indicates that the session shouldn't perform any kind of timeout.
     • The integer value that need to be entered in the interval method is seconds.
 
 # Registration Page
 
-    • Here is the small implementation of the entire end-to-end process from the User:Entry-Servlet-Database.
-    • User:Entry - Created a html file that holds a simple Form Details with a Sign Up Button to redirect.
-    • Servlet - Created a servlet that was integrated by handling the parameter requests from the users and storing it in the database.
-    • Database - It stores the data recevied from the user at front-end to the tables at backend.
+• Here is the small implementation of the entire end-to-end process from the User:Entry-Servlet-Database.
+• User:Entry - Created a html file that holds a simple Form Details with a Sign Up Button to redirect.
+• Servlet - Created a servlet that was integrated by handling the parameter requests from the users and storing it in the database.
+• Database - It stores the data recevied from the user at front-end to the tables at backend.
 
 # JSP (Java Server Pages)
 
-    • It is defined as a combination of handling the features and capabilites of both HTML and Servlet within it and can perform dynamic responsiveness.
-    • Initially, By using PrintWriter class we are able to display the respective HTML client side integrated within the servlet program itself. This kind of approach is not a recommended approach since over the time when the amount of backend servlet logic and also the respective frontend visualization will become huge and would be difficult to handle it.
-    • HTML is a static responsive language to present, to overcome it and perform the respective dynamic responsiveness we will use,
+• It is defined as a combination of handling the features and capabilites of both HTML and Servlet within it and can perform dynamic responsiveness.
+• Initially, By using PrintWriter class we are able to display the respective HTML client side integrated within the servlet program itself. This kind of approach is not a recommended approach since over the time when the amount of backend servlet logic and also the respective frontend visualization will become huge and would be difficult to handle it.
+• HTML is a static responsive language to present, to overcome it and perform the respective dynamic responsiveness we will use,
 
-    • JSP is utilised to ensure both the servlet program and the the dynamic responses to the client will occur accurately.
+• JSP is utilised to ensure both the servlet program and the the dynamic responses to the client will occur accurately.
 
-    • There may be a question stating that, dont include the HTML tags in Servlet Program but Perform Servlet Program logic in JSP where in JSP performs the features of both HTML and Servlet. Why this way?
+• There may be a question stating that, dont include the HTML tags in Servlet Program but Perform Servlet Program logic in JSP where in JSP performs the features of both HTML and Servlet. Why this way?
 
-    • Integrating a static web page response in a Servlet Program wouldn't be efficient to perform rather than integrating a dynamic response with the Servlet Program in JSP.
+• Integrating a static web page response in a Servlet Program wouldn't be efficient to perform rather than integrating a dynamic response with the Servlet Program in JSP.
 
     • Some Key Fundamentals of JSP that is required to understand and build the Servlet Program in it are listed below:-
 
@@ -135,7 +135,7 @@ Fundamentals [Client-Server Architecture]
 
             --> It is denoted by <%= ... %>
 
-    • Differences between Servlet & JSP
+• Differences between Servlet & JSP
 
         Servlet
             • It is written in Java.
@@ -160,6 +160,6 @@ Fundamentals [Client-Server Architecture]
         2. VIEW -  It is responsible for displaying the data and taking user input. It holds either JSP or HTML.
         3. CONTROLLER - It is responsible for managing the user inputs and updating the model. It acts a middle man between the model and the view modules. It holds Servlets.
 
-    Note: Model and View modules cannot interact directly, With the help of Controller itself they can connect and interact about the operations.
+Note: Model and View modules cannot interact directly, With the help of Controller itself they can connect and interact about the operations.
 
-    <img width="1190" height="612" alt="Screenshot 2026-12-27 132239" src="https://github.com/user-attachments/assets/64656683-92af-4db9-825a-922c3bef405b" />
+<img width="1190" height="612" alt="Screenshot 2026-12-27 132239" src="https://github.com/user-attachments/assets/64656683-92af-4db9-825a-922c3bef405b" />
