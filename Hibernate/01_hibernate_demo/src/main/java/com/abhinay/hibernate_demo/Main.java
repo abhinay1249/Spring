@@ -25,7 +25,7 @@ public class Main {
     	
     	Transaction transaction = session.beginTransaction();
 
-		// Inserts the data
+		// -------------- Inserts the data ---------------------
 
 			// session.persist(emp);
 
