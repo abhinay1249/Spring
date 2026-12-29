@@ -119,3 +119,5 @@ Note:
         • Started the server and tested the endpoint again.
 
         Observation: Employee data was now retrieved from EmployeeRepository through EmployeeResource.
+        
+<img width="953" height="534" alt="image" src="https://github.com/user-attachments/assets/29396ee5-3530-4cd7-899e-e44f3edaf2e8" />
