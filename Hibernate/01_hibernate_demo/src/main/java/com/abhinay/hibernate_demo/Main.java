@@ -29,7 +29,7 @@ public class Main {
 
 			// session.persist(emp);
 
-		// Read the data or Fetch the data from the Database
+		// -------------- Read or Fetch the data -----------------
 
     		// Employee emp = session.find(Employee.class, 123); // eager fetching
     	
