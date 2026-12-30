@@ -35,7 +35,7 @@ public class Main {
     	
     		// Employee emp1 = session.byId(Employee.class).getReference(123);// lazy fetching
     	
-		// Updates the data
+		// -------------- Updates the data ------------------------
 
 			// session.merge(emp);
 
