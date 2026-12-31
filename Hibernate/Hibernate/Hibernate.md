@@ -145,3 +145,9 @@
 
     session.remove(emp);
   	transaction.commit();
+
+• In order to change the column name and create new tables then, you can use @Table(name="")
+
+• By the help of @Column(name=""), we can change the column name as well.
+
+
