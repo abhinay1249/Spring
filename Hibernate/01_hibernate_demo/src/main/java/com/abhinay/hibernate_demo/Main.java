@@ -39,7 +39,7 @@ public class Main {
 
 			// session.merge(emp);
 
-		// Deletes the data
+		// --------------- Deletes the data -----------------------
 
 			Employee emp = session.find(Employee.class, 124);
     	
