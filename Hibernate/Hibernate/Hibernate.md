@@ -148,7 +148,7 @@
 
 • In order to create new tables then, you can use @Table(name="")
 
-• By the help of @Column(name=""), we can change the column name as well.
+• To change the column name, by the help of @Column(name="") we can change the column name as well.
 
 • Key Note: 
 
