@@ -150,4 +150,13 @@
 
 • By the help of @Column(name=""), we can change the column name as well.
 
-•
+• @Entity
+    - Marks a Java class as a persistent entity.
+    - Default entity name is the Java class's simple name.
+    - Can be overridden using the name attribute.
+    - Entity name is used in JPQL queries.
+
+@Table
+- Specifies the database table to which the entity is mapped.
+- If not specified, the table name is derived from the entity class name using the naming strategy.
+- Can be overridden using name. @Table(name="")
