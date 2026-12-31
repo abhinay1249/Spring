@@ -150,4 +150,4 @@
 
 • By the help of @Column(name=""), we can change the column name as well.
 
-
+•
